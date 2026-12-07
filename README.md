@@ -76,6 +76,9 @@ VI: Đang trong giai đoạn khởi đầu và nghiên cứu phát triển.
 
 EN: Currently in its initial research and development stage.
 
+vi:tôi đang làm với AI không phải tự làm
+en:I'm working with AI, not doing it myself
+
 📩 Contact | Liên hệ 
 
 VI:
